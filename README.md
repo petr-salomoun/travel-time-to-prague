@@ -8,6 +8,22 @@ I used published train, bus and city transit timetables to model journeys from *
 
 GitHub shows the HTML as a file. Download it and open it in a browser to zoom, explore municipalities and switch between weekday, weekend and morning departures.
 
+## Static maps
+
+These previews use all 336 half-hourly ready-to-leave times from 30 Nov–6 Dec (all week, all day). All three use the same legend; best, average and worst use starts with a route.
+
+**Best**
+
+![Best travel time to Prague from Czech municipalities](data/map-best.png)
+
+**Average**
+
+![Average travel time to Prague from Czech municipalities](data/map-average.png)
+
+**Worst**
+
+![Worst travel time to Prague from Czech municipalities](data/map-worst.png)
+
 ## The advantage of starting at a hub
 
 In the morning sample, **Přibyslav is nearly 80 km closer to Prague than Brno**, yet its best time is almost identical, its average is half an hour longer, and its worst is about an hour longer. Likewise, Libina is much closer to Prague than Ostrava, but takes longer on all three measures in this window.
