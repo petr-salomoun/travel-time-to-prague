@@ -1,0 +1,41 @@
+MIT License with Attribution Requirement
+
+Copyright (c) 2026 Petr Salomoun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+2. Any public use, publication, redistribution, or derivative work based on this
+   software, analysis, or its outputs must include clear attribution to the
+   original author, Petr Salomoun, and a link to the original repository:
+   https://github.com/petr-salomoun/travel-time-to-prague
+
+This license applies only to original project code and prose. It does not apply
+to public input data or other third-party material, which retain their respective
+source terms; this license does not grant rights to or override those terms.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Data Licensing & Provenance Notice
+
+- Original project code and prose: Petr Salomoun's permissive attribution license (above).
+- Public input data: retain their respective providers' terms and attribution requirements.
+
+No ownership is claimed over underlying public datasets or other third-party material.
+Users should comply with the applicable source terms and citation requirements.
+See DATA_LICENSE.md for detailed data provenance and attribution guidance.

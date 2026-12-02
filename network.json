@@ -1,0 +1,476 @@
+{
+  "reference_local_midnight": "2026-11-30",
+  "timezone": "Europe/Prague",
+  "service_dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "connection_columns": [
+    "departure",
+    "arrival",
+    "from_stop",
+    "to_stop",
+    "run",
+    "sequence",
+    "pickup",
+    "dropoff"
+  ],
+  "policy": {
+    "feeds": "rail.zip, pid.zip, archived jmk.zip, and national_bus.zip (data/merged/ only, route_type 3 only); bus.zip omitted because reliable PID deduplication is unavailable; national_bus may overlap PID/JMK and is not deduplicated; PID and JMK route_type 2 excluded for national-rail deduplication; JMK route types limited to 0, 2, 3, and 800 before that exclusion",
+    "stops": "per-feed stop IDs remain distinct; all stops with valid names and coordinates are retained, including unused or non-boardable stops; national_bus rejects (0,0) coordinates and skips timed stops at stops with invalid/missing coordinates; access benchmarks can filter pickup permission separately",
+    "invalid_stop_times": "reject the entire dated trip for missing/invalid stops or times, duplicate sequences, or fewer than two stop times; never bridge gaps; national_bus omits blank-both placeholder rows and skips timed stops with missing/invalid coordinates, preserving the trip only with at least two usable times",
+    "restrictions": "blank or 0 allows boarding/alighting; all nonzero pickup_type and drop_off_type values disallow it; counts are dated stop-time rows; national_bus has no boarding restriction fields, so emitted permissions use the existing blank/default-allowed policy",
+    "national_bus_dates": "candidate runs are limited through 2026-12-10 inclusive due to steep coverage collapse on Dec 11-13; other feeds retain the full service date range",
+    "time_adjustments": "arrival is at least one second after the preceding departure; departure is at least its arrival; only deficient values are raised"
+  },
+  "feeds": {
+    "rail": {
+      "sha256": "e50fe7a9f4b2d665346e874e7d78e939f8417a14bf1024c74f122994f31829ec",
+      "service_dates": {
+        "2026-11-29": {
+          "active_trips": 6537,
+          "emitted_trips": 6527,
+          "rejected_trips": 10,
+          "connections": 69281
+        },
+        "2026-11-30": {
+          "active_trips": 8903,
+          "emitted_trips": 8892,
+          "rejected_trips": 11,
+          "connections": 91509
+        },
+        "2026-12-01": {
+          "active_trips": 8932,
+          "emitted_trips": 8922,
+          "rejected_trips": 10,
+          "connections": 91874
+        },
+        "2026-12-02": {
+          "active_trips": 8905,
+          "emitted_trips": 8891,
+          "rejected_trips": 14,
+          "connections": 91852
+        },
+        "2026-12-03": {
+          "active_trips": 8911,
+          "emitted_trips": 8897,
+          "rejected_trips": 14,
+          "connections": 91931
+        },
+        "2026-12-04": {
+          "active_trips": 8947,
+          "emitted_trips": 8941,
+          "rejected_trips": 6,
+          "connections": 92497
+        },
+        "2026-12-05": {
+          "active_trips": 6649,
+          "emitted_trips": 6635,
+          "rejected_trips": 14,
+          "connections": 70594
+        },
+        "2026-12-06": {
+          "active_trips": 6521,
+          "emitted_trips": 6507,
+          "rejected_trips": 14,
+          "connections": 69371
+        },
+        "2026-12-07": {
+          "active_trips": 8961,
+          "emitted_trips": 8950,
+          "rejected_trips": 11,
+          "connections": 91928
+        },
+        "2026-12-08": {
+          "active_trips": 8926,
+          "emitted_trips": 8920,
+          "rejected_trips": 6,
+          "connections": 91902
+        },
+        "2026-12-09": {
+          "active_trips": 8895,
+          "emitted_trips": 8881,
+          "rejected_trips": 14,
+          "connections": 91889
+        },
+        "2026-12-10": {
+          "active_trips": 8902,
+          "emitted_trips": 8888,
+          "rejected_trips": 14,
+          "connections": 91948
+        },
+        "2026-12-11": {
+          "active_trips": 8938,
+          "emitted_trips": 8932,
+          "rejected_trips": 6,
+          "connections": 92423
+        },
+        "2026-12-12": {
+          "active_trips": 6619,
+          "emitted_trips": 6613,
+          "rejected_trips": 6,
+          "connections": 70653
+        },
+        "2026-12-13": {
+          "active_trips": 6081,
+          "emitted_trips": 6076,
+          "rejected_trips": 5,
+          "connections": 66320
+        }
+      },
+      "invalid_stops": 0,
+      "excluded_routes": 0,
+      "rejected_trip_reasons": {
+        "fewer_than_two_stop_times": 155
+      },
+      "boarding_restrictions": {
+        "pickup_disallowed": 434243,
+        "dropoff_disallowed": 433872
+      },
+      "skipped_timed_stops": 0,
+      "time_adjustments": {
+        "values": 380,
+        "seconds": 131258
+      }
+    },
+    "pid": {
+      "sha256": "c330de2bb9bd697456d09cd4098520edfbd04bea76c57bedd8045a8233ff2cf5",
+      "service_dates": {
+        "2026-11-29": {
+          "active_trips": 0,
+          "emitted_trips": 0,
+          "rejected_trips": 0,
+          "connections": 0
+        },
+        "2026-11-30": {
+          "active_trips": 48099,
+          "emitted_trips": 48099,
+          "rejected_trips": 0,
+          "connections": 909484
+        },
+        "2026-12-01": {
+          "active_trips": 48105,
+          "emitted_trips": 48105,
+          "rejected_trips": 0,
+          "connections": 908991
+        },
+        "2026-12-02": {
+          "active_trips": 48072,
+          "emitted_trips": 48072,
+          "rejected_trips": 0,
+          "connections": 908890
+        },
+        "2026-12-03": {
+          "active_trips": 48072,
+          "emitted_trips": 48072,
+          "rejected_trips": 0,
+          "connections": 908943
+        },
+        "2026-12-04": {
+          "active_trips": 48079,
+          "emitted_trips": 48079,
+          "rejected_trips": 0,
+          "connections": 909134
+        },
+        "2026-12-05": {
+          "active_trips": 25720,
+          "emitted_trips": 25720,
+          "rejected_trips": 0,
+          "connections": 509053
+        },
+        "2026-12-06": {
+          "active_trips": 25545,
+          "emitted_trips": 25545,
+          "rejected_trips": 0,
+          "connections": 508759
+        },
+        "2026-12-07": {
+          "active_trips": 48151,
+          "emitted_trips": 48151,
+          "rejected_trips": 0,
+          "connections": 909315
+        },
+        "2026-12-08": {
+          "active_trips": 47959,
+          "emitted_trips": 47959,
+          "rejected_trips": 0,
+          "connections": 908583
+        },
+        "2026-12-09": {
+          "active_trips": 47959,
+          "emitted_trips": 47959,
+          "rejected_trips": 0,
+          "connections": 908674
+        },
+        "2026-12-10": {
+          "active_trips": 47959,
+          "emitted_trips": 47959,
+          "rejected_trips": 0,
+          "connections": 908785
+        },
+        "2026-12-11": {
+          "active_trips": 47966,
+          "emitted_trips": 47966,
+          "rejected_trips": 0,
+          "connections": 908973
+        },
+        "2026-12-12": {
+          "active_trips": 25359,
+          "emitted_trips": 25359,
+          "rejected_trips": 0,
+          "connections": 508250
+        },
+        "2026-12-13": {
+          "active_trips": 25373,
+          "emitted_trips": 25373,
+          "rejected_trips": 0,
+          "connections": 508930
+        }
+      },
+      "invalid_stops": 629,
+      "excluded_routes": 86,
+      "rejected_trip_reasons": {},
+      "boarding_restrictions": {
+        "pickup_disallowed": 8383358,
+        "dropoff_disallowed": 8383154
+      },
+      "skipped_timed_stops": 0,
+      "time_adjustments": {
+        "values": 227206,
+        "seconds": 227926
+      }
+    },
+    "jmk": {
+      "sha256": "51713e762e796918d35be3e5b061201536f8763fded8dc182681e7afba97bfcb",
+      "service_dates": {
+        "2026-11-29": {
+          "active_trips": 8543,
+          "emitted_trips": 8543,
+          "rejected_trips": 0,
+          "connections": 158997
+        },
+        "2026-11-30": {
+          "active_trips": 18941,
+          "emitted_trips": 18941,
+          "rejected_trips": 0,
+          "connections": 309056
+        },
+        "2026-12-01": {
+          "active_trips": 18936,
+          "emitted_trips": 18936,
+          "rejected_trips": 0,
+          "connections": 309056
+        },
+        "2026-12-02": {
+          "active_trips": 18916,
+          "emitted_trips": 18916,
+          "rejected_trips": 0,
+          "connections": 309185
+        },
+        "2026-12-03": {
+          "active_trips": 18918,
+          "emitted_trips": 18918,
+          "rejected_trips": 0,
+          "connections": 309192
+        },
+        "2026-12-04": {
+          "active_trips": 18937,
+          "emitted_trips": 18937,
+          "rejected_trips": 0,
+          "connections": 309333
+        },
+        "2026-12-05": {
+          "active_trips": 8434,
+          "emitted_trips": 8434,
+          "rejected_trips": 0,
+          "connections": 158261
+        },
+        "2026-12-06": {
+          "active_trips": 8517,
+          "emitted_trips": 8517,
+          "rejected_trips": 0,
+          "connections": 159093
+        },
+        "2026-12-07": {
+          "active_trips": 18912,
+          "emitted_trips": 18912,
+          "rejected_trips": 0,
+          "connections": 309223
+        },
+        "2026-12-08": {
+          "active_trips": 18909,
+          "emitted_trips": 18909,
+          "rejected_trips": 0,
+          "connections": 309208
+        },
+        "2026-12-09": {
+          "active_trips": 18895,
+          "emitted_trips": 18895,
+          "rejected_trips": 0,
+          "connections": 309165
+        },
+        "2026-12-10": {
+          "active_trips": 18897,
+          "emitted_trips": 18897,
+          "rejected_trips": 0,
+          "connections": 309172
+        },
+        "2026-12-11": {
+          "active_trips": 18916,
+          "emitted_trips": 18916,
+          "rejected_trips": 0,
+          "connections": 309313
+        },
+        "2026-12-12": {
+          "active_trips": 8433,
+          "emitted_trips": 8433,
+          "rejected_trips": 0,
+          "connections": 157914
+        },
+        "2026-12-13": {
+          "active_trips": 8520,
+          "emitted_trips": 8520,
+          "rejected_trips": 0,
+          "connections": 158915
+        }
+      },
+      "invalid_stops": 0,
+      "excluded_routes": 28,
+      "rejected_trip_reasons": {},
+      "boarding_restrictions": {
+        "pickup_disallowed": 1738227,
+        "dropoff_disallowed": 1738149
+      },
+      "skipped_timed_stops": 0,
+      "time_adjustments": {
+        "values": 235113,
+        "seconds": 235275
+      }
+    },
+    "national_bus": {
+      "sha256": "1357817ae0c863267ebc6eed33d81dd511851745fe5f9aabaa96821d411e2853",
+      "service_dates": {
+        "2026-11-29": {
+          "active_trips": 45670,
+          "emitted_trips": 45655,
+          "rejected_trips": 15,
+          "connections": 787419
+        },
+        "2026-11-30": {
+          "active_trips": 122281,
+          "emitted_trips": 122249,
+          "rejected_trips": 32,
+          "connections": 1930969
+        },
+        "2026-12-01": {
+          "active_trips": 122053,
+          "emitted_trips": 122021,
+          "rejected_trips": 32,
+          "connections": 1929608
+        },
+        "2026-12-02": {
+          "active_trips": 122120,
+          "emitted_trips": 122088,
+          "rejected_trips": 32,
+          "connections": 1930394
+        },
+        "2026-12-03": {
+          "active_trips": 122040,
+          "emitted_trips": 122008,
+          "rejected_trips": 32,
+          "connections": 1929535
+        },
+        "2026-12-04": {
+          "active_trips": 122096,
+          "emitted_trips": 122064,
+          "rejected_trips": 32,
+          "connections": 1930364
+        },
+        "2026-12-05": {
+          "active_trips": 47545,
+          "emitted_trips": 47529,
+          "rejected_trips": 16,
+          "connections": 822744
+        },
+        "2026-12-06": {
+          "active_trips": 47531,
+          "emitted_trips": 47516,
+          "rejected_trips": 15,
+          "connections": 818568
+        },
+        "2026-12-07": {
+          "active_trips": 122037,
+          "emitted_trips": 122005,
+          "rejected_trips": 32,
+          "connections": 1929721
+        },
+        "2026-12-08": {
+          "active_trips": 121986,
+          "emitted_trips": 121954,
+          "rejected_trips": 32,
+          "connections": 1929267
+        },
+        "2026-12-09": {
+          "active_trips": 122026,
+          "emitted_trips": 121994,
+          "rejected_trips": 32,
+          "connections": 1929880
+        },
+        "2026-12-10": {
+          "active_trips": 121971,
+          "emitted_trips": 121939,
+          "rejected_trips": 32,
+          "connections": 1929314
+        },
+        "2026-12-11": {
+          "active_trips": 0,
+          "emitted_trips": 0,
+          "rejected_trips": 0,
+          "connections": 0
+        },
+        "2026-12-12": {
+          "active_trips": 0,
+          "emitted_trips": 0,
+          "rejected_trips": 0,
+          "connections": 0
+        },
+        "2026-12-13": {
+          "active_trips": 0,
+          "emitted_trips": 0,
+          "rejected_trips": 0,
+          "connections": 0
+        }
+      },
+      "invalid_stops": 351,
+      "excluded_routes": 1348,
+      "rejected_trip_reasons": {
+        "fewer_than_two_stop_times": 334
+      },
+      "boarding_restrictions": {
+        "pickup_disallowed": 0,
+        "dropoff_disallowed": 0
+      },
+      "skipped_timed_stops": 19440,
+      "time_adjustments": {
+        "values": 272290,
+        "seconds": 273054
+      }
+    }
+  },
+  "stop_count": 75673,
+  "run_count": 2174536,
+  "connection_count": 36073602
+}

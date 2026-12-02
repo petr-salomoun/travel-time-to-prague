@@ -1,0 +1,6 @@
+numpy==2.4.6
+scipy==1.15.3
+numba==0.65.1
+shapely==2.1.2
+pyproj==3.7.2
+ijson==3.5.0

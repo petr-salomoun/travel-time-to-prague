@@ -1,0 +1,529 @@
+{
+ "currentVersion": 11.5,
+ "cimVersion": "3.5.0",
+ "id": 12,
+ "name": "Obec",
+ "type": "Feature Layer",
+ "description": "",
+ "geometryType": "esriGeometryPolygon",
+ "sourceSpatialReference": {
+  "wkid": 102067,
+  "latestWkid": 5514,
+  "xyTolerance": 0.001,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -33699800,
+  "falseY": -33699800,
+  "xyUnits": 10000,
+  "falseZ": -100000,
+  "zUnits": 10000,
+  "falseM": -100000,
+  "mUnits": 10000
+ },
+ "spatialReference": {
+  "wkid": 102067,
+  "latestWkid": 5514,
+  "xyTolerance": 0.001,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -33699800,
+  "falseY": -33699800,
+  "xyUnits": 1.3363876424698351E8,
+  "falseZ": -100000,
+  "zUnits": 10000,
+  "falseM": -100000,
+  "mUnits": 10000
+ },
+ "copyrightText": "",
+ "parentLayer": null,
+ "subLayers": [],
+ "minScale": 100000,
+ "maxScale": 50001,
+ "drawingInfo": {
+  "renderer": {
+   "type": "simple",
+   "symbol": {
+    "type": "esriSFS",
+    "style": "esriSFSSolid",
+    "color": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "outline": {
+     "type": "esriSLS",
+     "style": "esriSLSSolid",
+     "color": [
+      0,
+      92,
+      230,
+      255
+     ],
+     "width": 2
+    }
+   }
+  },
+  "scaleSymbols": false,
+  "transparency": 0,
+  "labelingInfo": [
+   {
+    "labelExpression": "[nazev]",
+    "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+    "removeDuplicates": "none",
+    "multiPart": "labelPerPart",
+    "deconflictionStrategy": "dynamic",
+    "repeatLabel": false,
+    "allowOverrun": true,
+    "stackLabel": false,
+    "useCodedValues": true,
+    "maxScale": 0,
+    "minScale": 0,
+    "name": "Default",
+    "priority": 13,
+    "symbol": {
+     "type": "esriTS",
+     "color": [
+      0,
+      90,
+      230,
+      255
+     ],
+     "backgroundColor": null,
+     "borderLineColor": null,
+     "borderLineSize": null,
+     "verticalAlignment": "bottom",
+     "horizontalAlignment": "center",
+     "rightToLeft": false,
+     "angle": 0,
+     "xoffset": 0,
+     "yoffset": 0,
+     "kerning": true,
+     "haloColor": null,
+     "haloSize": null,
+     "font": {
+      "family": "Arial",
+      "size": 10,
+      "style": "normal",
+      "weight": "bold",
+      "decoration": "none"
+     }
+    }
+   }
+  ]
+ },
+ "defaultVisibility": true,
+ "extent": {
+  "xmin": -904585.2800000012,
+  "ymin": -1227295.8299999982,
+  "xmax": -431724.30000000075,
+  "ymax": -935236.9499999993,
+  "spatialReference": {
+   "wkid": 102067,
+   "latestWkid": 5514,
+   "xyTolerance": 0.001,
+   "zTolerance": 0.001,
+   "mTolerance": 0.001,
+   "falseX": -33699800,
+   "falseY": -33699800,
+   "xyUnits": 1.3363876424698351E8,
+   "falseZ": -100000,
+   "zUnits": 10000,
+   "falseM": -100000,
+   "mUnits": 10000
+  }
+ },
+ "hasAttachments": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "displayField": "nazev",
+ "typeIdField": null,
+ "subtypeFieldName": null,
+ "subtypeField": null,
+ "defaultSubtypeCode": null,
+ "fields": [
+  {
+   "name": "objectid",
+   "type": "esriFieldTypeOID",
+   "alias": "objectid",
+   "domain": null
+  },
+  {
+   "name": "kod",
+   "type": "esriFieldTypeInteger",
+   "alias": "Kód obce",
+   "domain": null
+  },
+  {
+   "name": "nazev",
+   "type": "esriFieldTypeString",
+   "alias": "Název obce",
+   "length": 48,
+   "domain": null
+  },
+  {
+   "name": "nespravny",
+   "type": "esriFieldTypeString",
+   "alias": "Příznak nesprávnosti",
+   "length": 1,
+   "domain": null
+  },
+  {
+   "name": "statuskod",
+   "type": "esriFieldTypeInteger",
+   "alias": "Status obce",
+   "domain": {
+    "type": "codedValue",
+    "name": "VFR_StatusObce",
+    "description": "",
+    "codedValues": [
+     {
+      "name": "Vojenský újezd",
+      "code": 1
+     },
+     {
+      "name": "Obec",
+      "code": 2
+     },
+     {
+      "name": "Město",
+      "code": 3
+     },
+     {
+      "name": "Statutární město",
+      "code": 4
+     },
+     {
+      "name": "Hlavní město",
+      "code": 5
+     },
+     {
+      "name": "Městys",
+      "code": 6
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "okres",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Nadřazený okres",
+   "domain": null
+  },
+  {
+   "name": "pou",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Nadřazený POU",
+   "domain": null
+  },
+  {
+   "name": "platiod",
+   "type": "esriFieldTypeDate",
+   "alias": "Začátek platnosti",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "platido",
+   "type": "esriFieldTypeDate",
+   "alias": "Konec platnosti",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "idtransakce",
+   "type": "esriFieldTypeDouble",
+   "alias": "ID transakce v RÚIAN",
+   "domain": null
+  },
+  {
+   "name": "globalniidnavrhuzmeny",
+   "type": "esriFieldTypeDouble",
+   "alias": "ID návrhu změny v ISÚI",
+   "domain": null
+  },
+  {
+   "name": "clenenismrozsahkod",
+   "type": "esriFieldTypeInteger",
+   "alias": "Rozsah členění statutárního města na MOMC",
+   "domain": {
+    "type": "codedValue",
+    "name": "VFR_CleneniSmRozsah",
+    "description": "",
+    "codedValues": [
+     {
+      "name": "Částečné",
+      "code": 1
+     },
+     {
+      "name": "Úplné",
+      "code": 2
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "clenenismtypkod",
+   "type": "esriFieldTypeInteger",
+   "alias": "Typ MOMC, na něž je statutární město rozčleněno",
+   "domain": {
+    "type": "codedValue",
+    "name": "VFR_CleneniSmTyp",
+    "description": "",
+    "codedValues": [
+     {
+      "name": "Městská část",
+      "code": 1
+     },
+     {
+      "name": "Městský obvod",
+      "code": 2
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "nutslau",
+   "type": "esriFieldTypeString",
+   "alias": "Kód územního celku v NUTS / LAU",
+   "length": 12,
+   "domain": null
+  },
+  {
+   "name": "datumvzniku",
+   "type": "esriFieldTypeDate",
+   "alias": "Datum vzniku prvku",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "shape",
+   "type": "esriFieldTypeGeometry",
+   "alias": "shape",
+   "domain": null
+  },
+  {
+   "name": "st_area(shape)",
+   "type": "esriFieldTypeDouble",
+   "alias": "st_area(shape)",
+   "domain": null
+  },
+  {
+   "name": "st_length(shape)",
+   "type": "esriFieldTypeDouble",
+   "alias": "st_length(shape)",
+   "domain": null
+  }
+ ],
+ "geometryField": {
+  "name": "shape",
+  "type": "esriFieldTypeGeometry",
+  "alias": "shape"
+ },
+ "indexes": [
+  {
+   "name": "g33okres",
+   "fields": "okres",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "g33pou",
+   "fields": "pou",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "i33kod",
+   "fields": "kod",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "r23_sde_rowid_uk",
+   "fields": "objectid",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  },
+  {
+   "name": "a8_ix1",
+   "fields": "shape",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  }
+ ],
+ "subtypes": [],
+ "relationships": [
+  {
+   "id": 23,
+   "name": "Mop",
+   "relatedTableId": 9,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{15604573-7412-458D-B1D0-D2B8FCFA45BE}"
+  },
+  {
+   "id": 15,
+   "name": "Ulice",
+   "relatedTableId": 4,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{B8934BAA-D0FF-41D0-937C-0C93A19DFD29}"
+  },
+  {
+   "id": 18,
+   "name": "KatastralniUzemi",
+   "relatedTableId": 7,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{DC8037D7-F77D-4F51-B8AE-80F3ED6FB5E6}"
+  },
+  {
+   "id": 26,
+   "name": "VolebniOkrsek",
+   "relatedTableId": 20,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{41D8BB97-F020-47CE-A0DE-F4627CABD0AA}"
+  },
+  {
+   "id": 24,
+   "name": "SpravniObvod",
+   "relatedTableId": 10,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{B7E0ACFB-F91F-4B1A-A600-DB2E8BA50CD5}"
+  },
+  {
+   "id": 21,
+   "name": "Momc",
+   "relatedTableId": 8,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{9E9BE760-FB56-4544-A1B7-62F7F5DE2FCC}"
+  },
+  {
+   "id": 25,
+   "name": "CastObce",
+   "relatedTableId": 11,
+   "role": "esriRelRoleOrigin",
+   "keyField": "Kod",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{DD133C9D-B3D4-442D-91C8-E43DE6199BDD}"
+  },
+  {
+   "id": 27,
+   "name": "Okres",
+   "relatedTableId": 15,
+   "role": "esriRelRoleDestination",
+   "keyField": "Okres",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{90393518-83B9-47E1-9C76-35E6166BE1DB}"
+  },
+  {
+   "id": 28,
+   "name": "Pou",
+   "relatedTableId": 13,
+   "role": "esriRelRoleDestination",
+   "keyField": "Pou",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{8999BA27-9EEA-4BAC-896E-02F7D8FA319E}"
+  }
+ ],
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "hasLabels": true,
+ "capabilities": "Map,Query,Data",
+ "maxRecordCount": 1000000,
+ "maxSelectionCount": 2000,
+ "supportsStatistics": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsAdvancedQueries": true,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "isDataVersioned": false,
+ "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+ "useStandardizedQueries": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "advancedQueryCapabilities": {
+  "useStandardizedQueries": true,
+  "supportsStatistics": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsDistinct": true,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsPagination": true,
+  "supportsLod": false,
+  "supportsQueryWithLodSR": false,
+  "supportsTrueCurve": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsReturningQueryExtent": true,
+  "supportsQueryWithDistance": true,
+  "supportsSqlExpression": true,
+  "supportsTimeRelation": true,
+  "supportsSqlFormat": false,
+  "supportsQueryAnalytic": true,
+  "supportsCurrentUserQueries": true
+ },
+ "supportsDatumTransformation": true,
+ "advancedQueryAnalyticCapabilities": {
+  "supportsLinearRegression": true,
+  "supportsAsync": false,
+  "supportsPercentileAnalytic": false
+ },
+ "dateFieldsTimeReference": null,
+ "preferredTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "hasGeometryProperties": true,
+ "geometryProperties": {
+  "shapeAreaFieldName": "st_area(shape)",
+  "shapeLengthFieldName": "st_length(shape)",
+  "units": "esriMeters",
+  "mapUnits": {"uwkid": 9001}
+ },
+ "hasMetadata": true,
+ "isDataArchived": false,
+ "archivingInfo": {
+  "supportsQueryWithHistoricMoment": false,
+  "startArchivingMoment": -1
+ },
+ "supportsCoordinatesQuantization": true,
+ "supportsDynamicLegends": true
+}

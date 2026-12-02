@@ -1,0 +1,2 @@
+# Preserve the CSV writer's CRLF record endings in checksummed artifacts.
+*.csv -text whitespace=cr-at-eol

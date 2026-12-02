@@ -1,0 +1,61 @@
+{
+  "date_start": "2026-11-30",
+  "date_end": "2026-12-13",
+  "sample_interval_minutes": 30,
+  "horizon_seconds": null,
+  "walking_route_multiplier": 1.25,
+  "walking_speed_kmh": 4.5,
+  "access_definition": "all boardable stops within municipality boundaries",
+  "origin_distance_limit_m": null,
+  "municipalities_without_in_boundary_boardable_stops": "unavailable on the included network",
+  "transfer_radius_m": 400.0,
+  "egress_radius_m": 1500.0,
+  "boarding_change_seconds": 120,
+  "destination_lat_lon": [
+    50.087,
+    14.4212
+  ],
+  "walking_distance": "EPSG:5514 straight-line distance",
+  "direct_walking_excluded": true,
+  "municipalities": 6258,
+  "stops": 75673,
+  "access_stops": 45770,
+  "connections": 36073602,
+  "access_candidates": 43921,
+  "transfer_candidates": 542739,
+  "egress_stops": 481,
+  "coverage": {
+    "week_all": {
+      "served": 2033860,
+      "total": 2102688
+    },
+    "weekday_all": {
+      "served": 1452868,
+      "total": 1501920
+    },
+    "sat_all": {
+      "served": 290496,
+      "total": 300384
+    },
+    "sun_all": {
+      "served": 290496,
+      "total": 300384
+    },
+    "week_am": {
+      "served": 338984,
+      "total": 350448
+    },
+    "weekday_am": {
+      "served": 242152,
+      "total": 250320
+    },
+    "sat_am": {
+      "served": 48416,
+      "total": 50064
+    },
+    "sun_am": {
+      "served": 48416,
+      "total": 50064
+    }
+  }
+}
